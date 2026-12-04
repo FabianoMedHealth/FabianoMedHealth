@@ -144,11 +144,3 @@ Também: Microsoft 365 · Entra ID · Intune · Power Automate · Service Desk/I
 **Formação:** Tecnólogo em Sistemas de Informação, Faculdades Flamingo · Técnico em Eletrônica, Colégio Técnico Flamingo
 
 **Certificações:** Yellow Belt Lean Six Sigma (FM2S, 2025) · Fundamentos do Microsoft 365 e Introdução ao Azure (Microsoft Learn)
-
----
-
-### 📊 Atividade no GitHub
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=FabianoMedHealth&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
-</p>
